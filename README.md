@@ -64,6 +64,10 @@ Wrapper for otel log provider.
 
 Wrapper for otel metrics provider.
 
+### [pgxmod](https://github.com/go-srvc/mods/blob/main/pgxmod)
+
+PostgreSQL module wrapping native `pgxpool.Pool`.
+
 ### [sigmod](https://github.com/go-srvc/mods/blob/main/sigmod)
 
 Signal handling module for graceful application shutdown.
