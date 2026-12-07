@@ -3,7 +3,7 @@ module github.com/go-srvc/mods/sigmod
 go 1.27.4
 
 require (
-	github.com/go-srvc/srvc v1.17.0
+	github.com/go-srvc/srvc v1.17.1
 	github.com/stretchr/testify v1.12.1
 )
 
