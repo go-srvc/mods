@@ -1,10 +1,10 @@
 module github.com/go-srvc/mods/pgxmod
 
-go 1.27.4
+go 1.27.5
 
 require (
 	github.com/exaring/otelpgx v0.14.0
-	github.com/go-srvc/srvc v1.17.1
+	github.com/go-srvc/srvc v1.17.2
 	github.com/jackc/pgx/v5 v5.13.0
 	github.com/stretchr/testify v1.12.1
 	go.opentelemetry.io/otel v1.48.0
