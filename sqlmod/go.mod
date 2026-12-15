@@ -1,10 +1,10 @@
 module github.com/go-srvc/mods/sqlmod
 
-go 1.27.4
+go 1.27.5
 
 require (
 	github.com/XSAM/otelsql v0.44.0
-	github.com/go-srvc/srvc v1.17.1
+	github.com/go-srvc/srvc v1.17.2
 	github.com/lib/pq v1.12.3
 	github.com/stretchr/testify v1.12.1
 	go.opentelemetry.io/otel v1.48.0
