@@ -4,7 +4,7 @@ go 1.27.5
 
 require (
 	github.com/XSAM/otelsql v0.44.0
-	github.com/go-srvc/srvc v1.17.2
+	github.com/go-srvc/srvc v1.18.0
 	github.com/jmoiron/sqlx v1.4.0
 	github.com/lib/pq v1.12.3
 	github.com/stretchr/testify v1.12.1

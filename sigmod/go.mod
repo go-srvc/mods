@@ -3,8 +3,8 @@ module github.com/go-srvc/mods/sigmod
 go 1.27.5
 
 require (
-	github.com/go-srvc/srvc v1.17.2
+	github.com/go-srvc/srvc v1.18.0
 	github.com/stretchr/testify v1.12.1
 )
 
-require go.yaml.in/yaml/v3 v3.0.5 // indirect
+require go.yaml.in/yaml/v3 v3.0.6 // indirect
